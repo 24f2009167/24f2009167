@@ -1,9 +1,11 @@
 <h1 align="center">Hi, I'm Kashish Panwar 👋</h1>
 
-<h3 align="center">Data Science & AI Student | Software Developer</h3>
+<h3 align="center">
+Data Science & AI Student | Software Developer
+</h3>
 
 <p align="center">
-  IIT Madras • Building software • Exploring Machine Learning
+  IIT Madras • Building Software • Exploring Machine Learning
 </p>
 
 ---
@@ -18,10 +20,24 @@
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,flask,html,css,js,git,github,vscode" />
+**Programming & Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,sqlite" />
+</p>
+
+**Web Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,flask,vue" />
+</p>
+
+**Developer Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,bash" />
 </p>
 
 ---
@@ -36,14 +52,6 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=24f2009167&theme=tokyonight"/>
 </p>
-
----
-
-## 🚀 Featured Projects
-
-- [Placement Portal](https://github.com/24f2009167/placement-portal) — A web-based application for managing placement activities.
-- Data Analytics Dashboard — Exploring data through interactive visualizations.
-- UcoTrace — A technology solution focused on used cooking oil tracking.
 
 ---
 
