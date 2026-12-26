@@ -13,7 +13,7 @@ Data Science & AI Student | Software Developer
 ## 👩‍💻 About Me
 
 - 🎓 Pursuing a BS in Data Science and Artificial Intelligence at IIT Madras.
-- 💻 Summer Intern at Vicharanashala Lab, IIT Ropar.
+- 💻 Former Summer Intern at Vicharanashala Lab (VLED), IIT Ropar.
 - 🔭 Building full-stack applications and data analytics projects.
 - 🌱 Exploring Machine Learning and Data Analytics.
 - 🚀 Interested in solving real-world problems through technology.
