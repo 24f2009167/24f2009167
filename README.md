@@ -42,26 +42,15 @@ Data Science & AI Student | Software Developer
 
 ---
 
-## 📊 My GitHub Analytics
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=24f2009167&theme=github_dark" width="100%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=24f2009167&show_icons=true&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=24f2009167&layout=compact&theme=tokyonight" height="170"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=24f2009167&theme=github_dark" width="49%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=24f2009167&theme=github_dark" width="49%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=24f2009167&theme=github_dark" width="49%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=24f2009167&theme=github_dark&utcOffset=5.5" width="49%"/>
-</p>
-
----
-
-<p align="center">
-  Thanks for visiting my profile! ✨
+  <img src="https://streak-stats.demolab.com/?user=24f2009167&theme=tokyonight"/>
 </p>
 
 ---
