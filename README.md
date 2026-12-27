@@ -44,11 +44,13 @@ Data Science & AI Student | Software Developer
 </details>
 
 <details open>
-<summary><b>🗄️ Databases</b></summary>
+<summary><b>🗄️ Databases & Query Languages</b></summary>
 <br>
 
-![SQL](https://img.shields.io/badge/-SQL-166534?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-166534?style=for-the-badge)
 ![SQLite](https://img.shields.io/badge/-SQLite-3F6212?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-B45309?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-78716C?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </details>
 
