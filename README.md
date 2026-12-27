@@ -22,37 +22,57 @@ Data Science & AI Student | Software Developer
 
 ## 🛠️ Tech Stack & Tools
 
-**Programming & Database**
+<details open>
+<summary><b>💻 Programming Languages</b></summary>
+<br>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,sqlite" />
-</p>
+![Python](https://img.shields.io/badge/-Python-1F6FEB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-388BFD?style=for-the-badge&logo=javascript&logoColor=white)
 
-**Web Development**
+</details>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,flask,vue" />
-</p>
+<details open>
+<summary><b>🌐 Web Development</b></summary>
+<br>
 
-**Developer Tools**
+![HTML5](https://img.shields.io/badge/-HTML5-1F6FEB?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-388BFD?style=for-the-badge&logo=css3&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-1E3A5F?style=for-the-badge&logo=flask&logoColor=white)
+![Vue.js](https://img.shields.io/badge/-Vue.js-2563EB?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Jinja](https://img.shields.io/badge/-Jinja-1D4ED8?style=for-the-badge&logo=jinja&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,bash" />
-</p>
+</details>
 
----
+<details open>
+<summary><b>🗄️ Databases & Cloud</b></summary>
+<br>
 
-## 📊 GitHub Analytics
+![SQL](https://img.shields.io/badge/-SQL-1F6FEB?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/-SQLite-388BFD?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-1E3A5F?style=for-the-badge&logo=supabase&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>📊 Data Science & Machine Learning</b></summary>
+<br>
+
+![NumPy](https://img.shields.io/badge/-NumPy-1F6FEB?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-388BFD?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/-Matplotlib-1E3A5F?style=for-the-badge&logo=plotly&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/-Scikit--Learn-2563EB?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+</details>
+
+## ⚙️ Developer Tools & IDEs
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=24f2009167&show_icons=true&theme=tokyonight" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=24f2009167&layout=compact&theme=tokyonight" height="170"/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,bash,postman,linux&theme=dark" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=24f2009167&theme=tokyonight"/>
+  ━━━━━━━━━━━━━━ ✦ ━━━━━━━━━━━━━━
 </p>
-
 ---
 
 <p align="center">
