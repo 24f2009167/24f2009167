@@ -26,8 +26,8 @@ Data Science & AI Student | Software Developer
 <summary><b>💻 Programming Languages</b></summary>
 <br>
 
-![Python](https://img.shields.io/badge/-Python-1F6FEB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-388BFD?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-166534?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-B45309?style=for-the-badge&logo=javascript&logoColor=white)
 
 </details>
 
@@ -35,21 +35,20 @@ Data Science & AI Student | Software Developer
 <summary><b>🌐 Web Development</b></summary>
 <br>
 
-![HTML5](https://img.shields.io/badge/-HTML5-1F6FEB?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-388BFD?style=for-the-badge&logo=css3&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-1E3A5F?style=for-the-badge&logo=flask&logoColor=white)
-![Vue.js](https://img.shields.io/badge/-Vue.js-2563EB?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Jinja](https://img.shields.io/badge/-Jinja-1D4ED8?style=for-the-badge&logo=jinja&logoColor=white)
+![HTML5](https://img.shields.io/badge/-HTML5-166534?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-3F6212?style=for-the-badge&logo=css3&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-78716C?style=for-the-badge&logo=flask&logoColor=white)
+![Vue.js](https://img.shields.io/badge/-Vue.js-166534?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Jinja](https://img.shields.io/badge/-Jinja-B45309?style=for-the-badge&logo=jinja&logoColor=white)
 
 </details>
 
 <details open>
-<summary><b>🗄️ Databases & Cloud</b></summary>
+<summary><b>🗄️ Databases</b></summary>
 <br>
 
-![SQL](https://img.shields.io/badge/-SQL-1F6FEB?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/-SQLite-388BFD?style=for-the-badge&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-1E3A5F?style=for-the-badge&logo=supabase&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-166534?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/-SQLite-3F6212?style=for-the-badge&logo=sqlite&logoColor=white)
 
 </details>
 
@@ -57,10 +56,10 @@ Data Science & AI Student | Software Developer
 <summary><b>📊 Data Science & Machine Learning</b></summary>
 <br>
 
-![NumPy](https://img.shields.io/badge/-NumPy-1F6FEB?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-388BFD?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-1E3A5F?style=for-the-badge&logo=plotly&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/-Scikit--Learn-2563EB?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-166534?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-3F6212?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/-Matplotlib-78716C?style=for-the-badge)
+![Scikit Learn](https://img.shields.io/badge/-Scikit--Learn-B45309?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 </details>
 
